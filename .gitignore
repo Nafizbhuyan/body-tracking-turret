@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# Blender files (they store the local save path; the cad/ scripts regenerate the parts)
+*.blend
+*.blend1
+*.blend2
